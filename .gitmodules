@@ -1,0 +1,4 @@
+[submodule "ManorLords"]
+	path = ManorLords
+	url = https://github.com/daimonhq/moonlit-manorlords.git
+	branch = main
